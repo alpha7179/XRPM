@@ -434,22 +434,3 @@ STAGE 04 생선 모으기 대결 직후에 재생됩니다. 깜냥은 생선을 
 | `M` | 챕터와 스테이지 선택 창 |
 | `V` | 소리 끄기와 켜기 |
 | `Esc` | 컷씬 건너뛰기, 창 닫기 |
-
----
-
-## 실행과 개발
-
-Vite, React, Phaser로 만든 웹 프로젝트이며 게임 소스는 서브모듈인 [Deploy/](Deploy/)에 있습니다.
-
-```bash
-git clone --recurse-submodules <저장소 주소>
-cd Deploy
-npm install
-npm run dev      # 개발 서버 실행
-npm run build    # 프로덕션 빌드
-```
-
-| 경로 | 내용 |
-| :--- | :--- |
-| [Deploy/](Deploy/) | 게임 소스 (서브모듈) |
-| [.Images/](.Images/) | README용 인게임 캡처와 스프라이트 시트 |
