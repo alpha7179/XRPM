@@ -1,7 +1,6 @@
 <div align="center">
 
 # 집으로 가는 길
-## 바다 냄새를 따라
 
 ![타이틀](.Images/title.png)
 
