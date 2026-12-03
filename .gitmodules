@@ -1,0 +1,3 @@
+[submodule "Deploy"]
+	path = Deploy
+	url = https://gitlab.verse8.io/llahaoooo/2d-adventure-cute.git
